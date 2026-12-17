@@ -261,7 +261,7 @@
     "rate": "97918.0",
     "rise_and_fall": -10.0432,
     "name": "浙大网新",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -278,7 +278,7 @@
     "rate": "95998.0",
     "rise_and_fall": 2.9191,
     "name": "中际旭创",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -410,7 +410,7 @@
     "rate": "72093.0",
     "rise_and_fall": -5.0942,
     "name": "峨眉山A",
-    "hot_rank_chg": 2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -442,7 +442,7 @@
     "rate": "70737.0",
     "rise_and_fall": 1.4562,
     "name": "新易盛",
-    "hot_rank_chg": -2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -542,7 +542,7 @@
     "rate": "64202.0",
     "rise_and_fall": -0.4489,
     "name": "五洲新春",
-    "hot_rank_chg": 3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -574,7 +574,7 @@
     "rate": "63146.0",
     "rise_and_fall": 20.0,
     "name": "思特奇",
-    "hot_rank_chg": -2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -591,7 +591,7 @@
     "rate": "63128.0",
     "rise_and_fall": -10.0,
     "name": "荣联科技",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -641,7 +641,7 @@
     "rate": "58427.0",
     "rise_and_fall": 6.7237,
     "name": "中恒电气",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -658,7 +658,7 @@
     "rate": "57864.0",
     "rise_and_fall": 2.4093,
     "name": "工业富联",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -674,7 +674,7 @@
     "rate": "55387.0",
     "rise_and_fall": 9.9644,
     "name": "华菱线缆",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -691,7 +691,7 @@
     "rate": "54797.0",
     "rise_and_fall": -3.5783,
     "name": "中京电子",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -707,7 +707,7 @@
     "rate": "54600.0",
     "rise_and_fall": 3.8366,
     "name": "东信和平",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -723,7 +723,7 @@
     "rate": "54596.0",
     "rise_and_fall": 19.9887,
     "name": "广和通",
-    "hot_rank_chg": -3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -740,7 +740,7 @@
     "rate": "53195.0",
     "rise_and_fall": 6.7223,
     "name": "格尔软件",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -756,7 +756,7 @@
     "rate": "52789.0",
     "rise_and_fall": -9.9448,
     "name": "协鑫集成",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -788,7 +788,7 @@
     "rate": "51929.0",
     "rise_and_fall": 10.0271,
     "name": "东方通信",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -805,7 +805,7 @@
     "rate": "51881.0",
     "rise_and_fall": 5.5144,
     "name": "金牛化工",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -838,7 +838,7 @@
     "rate": "49049.0",
     "rise_and_fall": 10.0028,
     "name": "华之杰",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -855,7 +855,7 @@
     "rate": "48786.0",
     "rise_and_fall": 0.8832,
     "name": "天孚通信",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -887,7 +887,7 @@
     "rate": "47625.0",
     "rise_and_fall": 10.0135,
     "name": "三羊马",
-    "hot_rank_chg": 3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -921,7 +921,7 @@
     "rate": "46600.0",
     "rise_and_fall": -2.9029,
     "name": "拓维信息",
-    "hot_rank_chg": -2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -937,7 +937,7 @@
     "rate": "45600.0",
     "rise_and_fall": 1.0492,
     "name": "光迅科技",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -987,7 +987,7 @@
     "rate": "43607.0",
     "rise_and_fall": 10.0284,
     "name": "天龙股份",
-    "hot_rank_chg": 2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1004,7 +1004,7 @@
     "rate": "43216.0",
     "rise_and_fall": 3.8979,
     "name": "沪电股份",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1020,7 +1020,7 @@
     "rate": "42647.0",
     "rise_and_fall": 0.7209,
     "name": "长鑫科技",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1036,7 +1036,7 @@
     "rate": "42360.0",
     "rise_and_fall": 3.0928,
     "name": "红太阳",
-    "hot_rank_chg": 3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1052,7 +1052,7 @@
     "rate": "42034.0",
     "rise_and_fall": 10.058,
     "name": "百利电气",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1069,7 +1069,7 @@
     "rate": "42024.0",
     "rise_and_fall": -3.7468,
     "name": "大连热电",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1086,7 +1086,7 @@
     "rate": "41915.0",
     "rise_and_fall": 2.22,
     "name": "长飞光纤",
-    "hot_rank_chg": -3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1150,7 +1150,7 @@
     "rate": "40031.0",
     "rise_and_fall": 9.9668,
     "name": "安妮股份",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1167,7 +1167,7 @@
     "rate": "39306.0",
     "rise_and_fall": 10.0,
     "name": "鹿山新材",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1184,7 +1184,7 @@
     "rate": "38119.0",
     "rise_and_fall": -1.8759,
     "name": "宇树科技",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1200,7 +1200,7 @@
     "rate": "37945.0",
     "rise_and_fall": 10.0402,
     "name": "新华百货",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1217,7 +1217,7 @@
     "rate": "37830.0",
     "rise_and_fall": 0.665,
     "name": "亨通光电",
-    "hot_rank_chg": -2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1250,7 +1250,7 @@
     "rate": "36642.0",
     "rise_and_fall": -1.4365,
     "name": "华电辽能",
-    "hot_rank_chg": 4,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1266,7 +1266,7 @@
     "rate": "36581.0",
     "rise_and_fall": -0.7918,
     "name": "兆威机电",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1283,7 +1283,7 @@
     "rate": "36441.0",
     "rise_and_fall": 3.1,
     "name": "立讯精密",
-    "hot_rank_chg": -2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1299,7 +1299,7 @@
     "rate": "36327.0",
     "rise_and_fall": -5.3015,
     "name": "恒瑞医药",
-    "hot_rank_chg": -2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1315,7 +1315,7 @@
     "rate": "36180.0",
     "rise_and_fall": 3.2518,
     "name": "生益科技",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1331,7 +1331,7 @@
     "rate": "35423.0",
     "rise_and_fall": -3.8388,
     "name": "长虹美菱",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1348,7 +1348,7 @@
     "rate": "35283.0",
     "rise_and_fall": 4.279,
     "name": "福莱新材",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1364,7 +1364,7 @@
     "rate": "34166.0",
     "rise_and_fall": -2.1185,
     "name": "先导基电",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1380,7 +1380,7 @@
     "rate": "34162.0",
     "rise_and_fall": 0.0749,
     "name": "中国平安",
-    "hot_rank_chg": 3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1412,7 +1412,7 @@
     "rate": "34054.0",
     "rise_and_fall": -4.058,
     "name": "平潭发展",
-    "hot_rank_chg": 3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1428,7 +1428,7 @@
     "rate": "33647.0",
     "rise_and_fall": 0.5482,
     "name": "中国长城",
-    "hot_rank_chg": -4,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1444,7 +1444,7 @@
     "rate": "33154.0",
     "rise_and_fall": 11.2922,
     "name": "电科思仪",
-    "hot_rank_chg": -2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1460,7 +1460,7 @@
     "rate": "32956.0",
     "rise_and_fall": 2.5963,
     "name": "万向钱潮",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1510,7 +1510,7 @@
     "rate": "31609.0",
     "rise_and_fall": 10.0319,
     "name": "惠威科技",
-    "hot_rank_chg": 3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1527,7 +1527,7 @@
     "rate": "30984.0",
     "rise_and_fall": 7.0067,
     "name": "模塑科技",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1543,7 +1543,7 @@
     "rate": "30840.0",
     "rise_and_fall": -0.9158,
     "name": "长电科技",
-    "hot_rank_chg": -1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1559,7 +1559,7 @@
     "rate": "30622.0",
     "rise_and_fall": -5.638,
     "name": "协鑫能科",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1575,7 +1575,7 @@
     "rate": "30562.0",
     "rise_and_fall": 9.98,
     "name": "青海春天",
-    "hot_rank_chg": 1,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1592,7 +1592,7 @@
     "rate": "30399.0",
     "rise_and_fall": 3.7882,
     "name": "一鸣食品",
-    "hot_rank_chg": 3,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1642,7 +1642,7 @@
     "rate": "28899.0",
     "rise_and_fall": 9.9926,
     "name": "天奥电子",
-    "hot_rank_chg": 2,
+    "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
@@ -1656,7 +1656,7 @@
   ]
  },
  "status_msg": "success",
- "fetched_at": "2026-12-18T01:31:16+08:00",
- "fetched_epoch": 1797528676,
+ "fetched_at": "2026-12-18T01:37:42+08:00",
+ "fetched_epoch": 1797529062,
  "source": "https://dq.10jqka.com.cn/fuyao/hot_list_data/out/hot_list/v1/stock?stock_type=a&type=hour&list_type=normal"
 }
