@@ -1,0 +1,43 @@
+name: Capture THS Hot Stocks (1h)
+
+on:
+  schedule:
+    # GitHub cron 用 UTC：14:00 UTC = 北京时间 22:00（UTC+8 无夏令时）
+    # 周日~周四晚 -> 覆盖“每个交易日的前一晚 22:00”
+    - cron: '0 14 * * SUN,MON,TUE,WED,THU'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capture-ths-hot-hour
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch THS hot list (1h, top100)
+        run: python fetch_hot.py
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hot_hour_log
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: capture THS hot list $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M CST')"
+            git push
+          fi
