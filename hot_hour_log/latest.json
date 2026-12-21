@@ -3,17 +3,17 @@
  "data": {
   "stock_list": [
    {
-    "market": 33,
-    "code": "002583",
-    "rate": "140524.0",
-    "rise_and_fall": 9.9785,
-    "name": "海能达",
+    "market": 17,
+    "code": "603360",
+    "rate": "122868.0",
+    "rise_and_fall": 9.9665,
+    "name": "百傲化学",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "量子科技",
-      "卫星导航"
+      "光刻机",
+      "芯片概念"
      ],
      "popularity_tag": "2天2板"
     },
@@ -21,26 +21,26 @@
    },
    {
     "market": 33,
-    "code": "002268",
-    "rate": "101917.0",
-    "rise_and_fall": 5.957,
-    "name": "电科网安",
+    "code": "000066",
+    "rate": "72738.0",
+    "rise_and_fall": 9.984,
+    "name": "中国长城",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "数字货币",
-      "跨境支付(CIPS)"
+      "量子科技",
+      "国产操作系统"
      ],
-     "popularity_tag": "12天6板"
+     "popularity_tag": "首板涨停"
     },
     "order": 2
    },
    {
     "market": 33,
     "code": "002467",
-    "rate": "91300.0",
-    "rise_and_fall": 3.7584,
+    "rate": "72557.0",
+    "rise_and_fall": 6.4683,
     "name": "二六三",
     "hot_rank_chg": 0,
     "topic": null,
@@ -54,17 +54,17 @@
     "order": 3
    },
    {
-    "market": 33,
-    "code": "002017",
-    "rate": "83772.0",
-    "rise_and_fall": 10.0119,
-    "name": "东信和平",
+    "market": 17,
+    "code": "601360",
+    "rate": "62360.0",
+    "rise_and_fall": 10.0503,
+    "name": "三六零",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "电子身份证",
-      "跨境支付(CIPS)"
+      "国产操作系统",
+      "数据安全"
      ],
      "popularity_tag": "首板涨停"
     },
@@ -72,9 +72,76 @@
    },
    {
     "market": 33,
+    "code": "002583",
+    "rate": "58995.0",
+    "rise_and_fall": 10.0488,
+    "name": "海能达",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "量子科技",
+      "卫星导航"
+     ],
+     "popularity_tag": "3天3板"
+    },
+    "order": 5
+   },
+   {
+    "market": 33,
+    "code": "002268",
+    "rate": "57422.0",
+    "rise_and_fall": 7.5444,
+    "name": "电科网安",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "数字货币",
+      "跨境支付(CIPS)"
+     ]
+    },
+    "order": 6
+   },
+   {
+    "market": 17,
+    "code": "600797",
+    "rate": "55124.0",
+    "rise_and_fall": 10.0116,
+    "name": "浙大网新",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "华为鲲鹏",
+      "华为昇腾"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 7
+   },
+   {
+    "market": 33,
+    "code": "002045",
+    "rate": "45520.0",
+    "rise_and_fall": 10.0297,
+    "name": "国光电器",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "智能音箱",
+      "元宇宙"
+     ],
+     "popularity_tag": "4天4板"
+    },
+    "order": 8
+   },
+   {
+    "market": 33,
     "code": "002086",
-    "rate": "77100.0",
-    "rise_and_fall": -8.284,
+    "rate": "43638.0",
+    "rise_and_fall": -6.9355,
     "name": "东方海洋",
     "hot_rank_chg": 0,
     "topic": null,
@@ -85,64 +152,147 @@
      ],
      "popularity_tag": "持续上榜"
     },
-    "order": 5
+    "order": 9
    },
    {
     "market": 33,
-    "code": "000721",
-    "rate": "75231.0",
-    "rise_and_fall": 10.0211,
-    "name": "西安饮食",
+    "code": "002242",
+    "rate": "43411.0",
+    "rise_and_fall": 6.1751,
+    "name": "九阳股份",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "预制菜",
-      "职业教育"
-     ],
-     "popularity_tag": "10天7板"
+      "净水概念",
+      "家用电器"
+     ]
     },
-    "order": 6
+    "order": 10
    },
    {
     "market": 33,
-    "code": "002119",
-    "rate": "72970.0",
-    "rise_and_fall": 9.9849,
-    "name": "康强电子",
+    "code": "002131",
+    "rate": "43121.0",
+    "rise_and_fall": 10.1266,
+    "name": "利欧股份",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "先进封装",
-      "存储芯片"
+      "小红书概念",
+      "快手概念"
      ],
      "popularity_tag": "首板涨停"
     },
-    "order": 7
+    "order": 11
    },
    {
     "market": 33,
-    "code": "002045",
-    "rate": "66013.0",
-    "rise_and_fall": 9.9673,
-    "name": "国光电器",
+    "code": "002368",
+    "rate": "41282.0",
+    "rise_and_fall": 9.986,
+    "name": "太极股份",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "智能音箱",
-      "元宇宙"
+      "DRG/DIP",
+      "财税数字化"
      ],
      "popularity_tag": "3天3板"
     },
-    "order": 8
+    "order": 12
+   },
+   {
+    "market": 33,
+    "code": "002212",
+    "rate": "35827.0",
+    "rise_and_fall": 10.0583,
+    "name": "天融信",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "电子身份证",
+      "财税数字化"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 13
+   },
+   {
+    "market": 33,
+    "code": "002642",
+    "rate": "34864.0",
+    "rise_and_fall": 5.9513,
+    "name": "荣联科技",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "华为鲲鹏",
+      "数据安全"
+     ],
+     "popularity_tag": "2天1板"
+    },
+    "order": 14
+   },
+   {
+    "market": 33,
+    "code": "000656",
+    "rate": "33489.0",
+    "rise_and_fall": -9.8039,
+    "name": "金科股份",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "托育服务",
+      "物业管理"
+     ]
+    },
+    "order": 15
+   },
+   {
+    "market": 33,
+    "code": "002432",
+    "rate": "33314.0",
+    "rise_and_fall": 10.0,
+    "name": "九安医疗",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "血氧仪",
+      "智能穿戴"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 16
+   },
+   {
+    "market": 33,
+    "code": "000888",
+    "rate": "32058.0",
+    "rise_and_fall": 10.0267,
+    "name": "峨眉山A",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "冰雪产业",
+      "啤酒概念"
+     ],
+     "popularity_tag": "2天2板"
+    },
+    "order": 17
    },
    {
     "market": 33,
     "code": "000158",
-    "rate": "63056.0",
-    "rise_and_fall": 1.087,
+    "rate": "32041.0",
+    "rise_and_fall": 1.0215,
     "name": "常山北明",
     "hot_rank_chg": 0,
     "topic": null,
@@ -153,148 +303,13 @@
      ],
      "popularity_tag": "持续上榜"
     },
-    "order": 9
-   },
-   {
-    "market": 33,
-    "code": "002031",
-    "rate": "61191.0",
-    "rise_and_fall": 10.0791,
-    "name": "巨轮智能",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "减速器",
-      "人形机器人"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 10
-   },
-   {
-    "market": 17,
-    "code": "600376",
-    "rate": "57128.0",
-    "rise_and_fall": 6.5903,
-    "name": "首开股份",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "物业管理",
-      "租售同权"
-     ],
-     "popularity_tag": "5天4板"
-    },
-    "order": 11
-   },
-   {
-    "market": 33,
-    "code": "000888",
-    "rate": "56562.0",
-    "rise_and_fall": 10.0,
-    "name": "峨眉山A",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "冰雪产业",
-      "啤酒概念"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 12
-   },
-   {
-    "market": 33,
-    "code": "002242",
-    "rate": "53349.0",
-    "rise_and_fall": 1.8626,
-    "name": "九阳股份",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "净水概念",
-      "家用电器"
-     ]
-    },
-    "order": 13
-   },
-   {
-    "market": 17,
-    "code": "600877",
-    "rate": "48081.0",
-    "rise_and_fall": 3.3577,
-    "name": "电科芯片",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "MCU芯片",
-      "卫星导航"
-     ],
-     "popularity_tag": "4天3板"
-    },
-    "order": 14
-   },
-   {
-    "market": 33,
-    "code": "002642",
-    "rate": "47627.0",
-    "rise_and_fall": 10.0198,
-    "name": "荣联科技",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "华为鲲鹏",
-      "数据安全"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 15
-   },
-   {
-    "market": 33,
-    "code": "000572",
-    "rate": "47175.0",
-    "rise_and_fall": 10.0629,
-    "name": "海马汽车",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "网约车",
-      "乡村振兴"
-     ],
-     "popularity_tag": "5天3板"
-    },
-    "order": 16
-   },
-   {
-    "market": 17,
-    "code": "600719",
-    "rate": "45588.0",
-    "rise_and_fall": 10.0671,
-    "name": "大连热电",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "国企改革",
-      "大连自贸区"
-     ],
-     "popularity_tag": "6天4板"
-    },
-    "order": 17
+    "order": 18
    },
    {
     "market": 33,
     "code": "002724",
-    "rate": "45415.0",
-    "rise_and_fall": 9.962,
+    "rate": "31063.0",
+    "rise_and_fall": 10.0086,
     "name": "海洋王",
     "hot_rank_chg": 0,
     "topic": null,
@@ -303,89 +318,73 @@
       "军工",
       "无人机"
      ],
-     "popularity_tag": "2天2板"
-    },
-    "order": 18
-   },
-   {
-    "market": 17,
-    "code": "600396",
-    "rate": "42495.0",
-    "rise_and_fall": 9.9776,
-    "name": "华电辽能",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "碳中和",
-      "储能"
-     ],
-     "popularity_tag": "首板涨停"
+     "popularity_tag": "3天3板"
     },
     "order": 19
    },
    {
     "market": 33,
-    "code": "002368",
-    "rate": "40489.0",
-    "rise_and_fall": 9.9846,
-    "name": "太极股份",
+    "code": "000555",
+    "rate": "30614.0",
+    "rise_and_fall": 9.9849,
+    "name": "神州信息",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "DRG/DIP",
-      "财税数字化"
+      "数字货币",
+      "跨境支付(CIPS)"
      ],
-     "popularity_tag": "2天2板"
+     "popularity_tag": "首板涨停"
     },
     "order": 20
    },
    {
-    "market": 33,
-    "code": "000796",
-    "rate": "39607.0",
-    "rise_and_fall": 10.0977,
-    "name": "凯撒旅业",
+    "market": 17,
+    "code": "603232",
+    "rate": "29783.0",
+    "rise_and_fall": 9.9904,
+    "name": "格尔软件",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "免税店",
-      "海南自贸区"
+      "电子身份证",
+      "数字货币"
      ],
      "popularity_tag": "首板涨停"
     },
     "order": 21
    },
    {
-    "market": 17,
-    "code": "600797",
-    "rate": "38507.0",
-    "rise_and_fall": 3.1212,
-    "name": "浙大网新",
+    "market": 33,
+    "code": "000721",
+    "rate": "28591.0",
+    "rise_and_fall": 3.8351,
+    "name": "西安饮食",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "华为鲲鹏",
-      "华为昇腾"
-     ]
+      "预制菜",
+      "职业教育"
+     ],
+     "popularity_tag": "11天7板"
     },
     "order": 22
    },
    {
     "market": 33,
-    "code": "002617",
-    "rate": "37725.0",
-    "rise_and_fall": 10.0386,
-    "name": "露笑科技",
+    "code": "003029",
+    "rate": "27933.0",
+    "rise_and_fall": 9.9907,
+    "name": "吉大正元",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "电力物联网",
-      "第三代半导体"
+      "电子身份证",
+      "量子科技"
      ],
      "popularity_tag": "首板涨停"
     },
@@ -393,42 +392,60 @@
    },
    {
     "market": 33,
-    "code": "002685",
-    "rate": "35831.0",
-    "rise_and_fall": -6.6667,
-    "name": "华东重机",
+    "code": "002439",
+    "rate": "24983.0",
+    "rise_and_fall": 10.0067,
+    "name": "启明星辰",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "新型工业化",
-      "传感器"
-     ]
+      "数据安全",
+      "电子身份证"
+     ],
+     "popularity_tag": "首板涨停"
     },
     "order": 24
    },
    {
-    "market": 17,
-    "code": "603316",
-    "rate": "35528.0",
-    "rise_and_fall": 10.0,
-    "name": "诚邦股份",
+    "market": 33,
+    "code": "002017",
+    "rate": "23992.0",
+    "rise_and_fall": 3.8462,
+    "name": "东信和平",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "存储芯片",
-      "芯片概念"
+      "电子身份证",
+      "跨境支付(CIPS)"
      ],
-     "popularity_tag": "9天5板"
+     "popularity_tag": "2天1板"
     },
     "order": 25
    },
    {
+    "market": 33,
+    "code": "000573",
+    "rate": "23654.0",
+    "rise_and_fall": 10.0592,
+    "name": "粤宏远A",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "广东自贸区",
+      "粤港澳大湾区"
+     ],
+     "popularity_tag": "3天3板"
+    },
+    "order": 26
+   },
+   {
     "market": 17,
     "code": "600410",
-    "rate": "34347.0",
-    "rise_and_fall": -1.3189,
+    "rate": "23574.0",
+    "rise_and_fall": 0.2387,
     "name": "华胜天成",
     "hot_rank_chg": 0,
     "topic": null,
@@ -438,54 +455,37 @@
       "网络安全"
      ]
     },
-    "order": 26
-   },
-   {
-    "market": 33,
-    "code": "000881",
-    "rate": "32209.0",
-    "rise_and_fall": 10.08,
-    "name": "中广核技",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "雄安新区",
-      "国企改革"
-     ],
-     "popularity_tag": "2天2板"
-    },
     "order": 27
    },
    {
     "market": 33,
-    "code": "000586",
-    "rate": "32199.0",
-    "rise_and_fall": 10.0355,
-    "name": "汇源通信",
+    "code": "002104",
+    "rate": "23542.0",
+    "rise_and_fall": 10.0301,
+    "name": "恒宝股份",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "光纤概念",
-      "5G"
+      "电子身份证",
+      "数字货币"
      ],
-     "popularity_tag": "3天3板"
+     "popularity_tag": "首板涨停"
     },
     "order": 28
    },
    {
     "market": 33,
-    "code": "002163",
-    "rate": "32074.0",
-    "rise_and_fall": 9.9349,
-    "name": "海南发展",
+    "code": "002506",
+    "rate": "21918.0",
+    "rise_and_fall": 10.2041,
+    "name": "协鑫集成",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "海南自贸区",
-      "光伏建筑一体化"
+      "BC电池",
+      "TOPCON电池"
      ],
      "popularity_tag": "首板涨停"
     },
@@ -493,356 +493,280 @@
    },
    {
     "market": 17,
-    "code": "600418",
-    "rate": "31542.0",
-    "rise_and_fall": 0.0557,
-    "name": "江淮汽车",
+    "code": "600611",
+    "rate": "20812.0",
+    "rise_and_fall": 10.0,
+    "name": "大众交通",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "飞行汽车(eVTOL)",
-      "华为汽车"
-     ]
+      "云计算",
+      "算力租赁"
+     ],
+     "popularity_tag": "首板涨停"
     },
     "order": 30
    },
    {
-    "market": 33,
-    "code": "001317",
-    "rate": "30884.0",
-    "rise_and_fall": 10.0073,
-    "name": "三羊马",
+    "market": 17,
+    "code": "600376",
+    "rate": "20795.0",
+    "rise_and_fall": -2.957,
+    "name": "首开股份",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "拼多多概念",
-      "跨境电商"
+      "物业管理",
+      "租售同权"
      ],
-     "popularity_tag": "2天2板"
+     "popularity_tag": "6天4板"
     },
     "order": 31
    },
    {
-    "market": 17,
-    "code": "600658",
-    "rate": "29677.0",
-    "rise_and_fall": 9.949,
-    "name": "电子城",
+    "market": 33,
+    "code": "000525",
+    "rate": "20299.0",
+    "rise_and_fall": 9.98,
+    "name": "红太阳",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "京津冀一体化",
-      "国企改革"
+      "草甘膦",
+      "NMN概念"
      ],
-     "popularity_tag": "7天4板"
+     "popularity_tag": "首板涨停"
     },
     "order": 32
    },
    {
-    "market": 33,
-    "code": "000656",
-    "rate": "29402.0",
-    "rise_and_fall": -10.5263,
-    "name": "金科股份",
+    "market": 17,
+    "code": "688489",
+    "rate": "19586.0",
+    "rise_and_fall": 20.0,
+    "name": "三未信安",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "托育服务",
-      "物业管理"
-     ]
+      "量子科技",
+      "数字货币"
+     ],
+     "popularity_tag": "首板涨停"
     },
     "order": 33
    },
    {
-    "market": 17,
-    "code": "603083",
-    "rate": "28440.0",
-    "rise_and_fall": -4.5373,
-    "name": "剑桥科技",
+    "market": 33,
+    "code": "002119",
+    "rate": "19493.0",
+    "rise_and_fall": 5.3832,
+    "name": "康强电子",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "共封装光学(CPO)",
-      "F5G概念"
-     ]
+      "先进封装",
+      "存储芯片"
+     ],
+     "popularity_tag": "2天1板"
     },
     "order": 34
    },
    {
+    "market": 33,
+    "code": "000796",
+    "rate": "19246.0",
+    "rise_and_fall": 10.0592,
+    "name": "凯撒旅业",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "免税店",
+      "海南自贸区"
+     ],
+     "popularity_tag": "2天2板"
+    },
+    "order": 35
+   },
+   {
     "market": 17,
-    "code": "600171",
-    "rate": "27979.0",
-    "rise_and_fall": 5.9297,
-    "name": "上海贝岭",
+    "code": "600877",
+    "rate": "19226.0",
+    "rise_and_fall": 2.3305,
+    "name": "电科芯片",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
       "MCU芯片",
-      "汽车芯片"
-     ]
-    },
-    "order": 35
-   },
-   {
-    "market": 33,
-    "code": "002565",
-    "rate": "27531.0",
-    "rise_and_fall": 10.0473,
-    "name": "顺灏股份",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "卫星导航",
-      "商业航天"
+      "卫星导航"
      ],
-     "popularity_tag": "首板涨停"
+     "popularity_tag": "5天3板"
     },
     "order": 36
    },
    {
     "market": 33,
-    "code": "000573",
-    "rate": "27367.0",
-    "rise_and_fall": 9.9783,
-    "name": "粤宏远A",
+    "code": "002491",
+    "rate": "18699.0",
+    "rise_and_fall": 10.0235,
+    "name": "通鼎互联",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "广东自贸区",
-      "粤港澳大湾区"
+      "光纤概念",
+      "5G"
      ],
-     "popularity_tag": "2天2板"
+     "popularity_tag": "首板涨停"
     },
     "order": 37
    },
    {
     "market": 33,
-    "code": "000555",
-    "rate": "27183.0",
-    "rise_and_fall": 0.9931,
-    "name": "神州信息",
+    "code": "300229",
+    "rate": "18628.0",
+    "rise_and_fall": 20.0,
+    "name": "拓尔思",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "数字货币",
-      "跨境支付(CIPS)"
-     ]
+      "MLOps概念",
+      "Web3.0"
+     ],
+     "popularity_tag": "首板涨停"
     },
     "order": 38
    },
    {
     "market": 17,
-    "code": "603690",
-    "rate": "26145.0",
-    "rise_and_fall": 9.9896,
-    "name": "至纯科技",
+    "code": "603051",
+    "rate": "18188.0",
+    "rise_and_fall": 10.0093,
+    "name": "鹿山新材",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "中芯国际概念",
-      "存储芯片"
+      "人形机器人",
+      "柔性屏(折叠屏)"
      ],
-     "popularity_tag": "首板涨停"
+     "popularity_tag": "3天2板"
     },
     "order": 39
    },
    {
     "market": 33,
-    "code": "000678",
-    "rate": "26039.0",
-    "rise_and_fall": 1.1918,
-    "name": "襄阳轴承",
+    "code": "300674",
+    "rate": "17392.0",
+    "rise_and_fall": 19.9754,
+    "name": "宇信科技",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "减速器",
-      "农机"
+      "数字货币",
+      "财税数字化"
      ],
-     "popularity_tag": "2天1板"
+     "popularity_tag": "首板涨停"
     },
     "order": 40
    },
    {
     "market": 33,
-    "code": "002432",
-    "rate": "25964.0",
-    "rise_and_fall": 4.9587,
-    "name": "九安医疗",
+    "code": "002685",
+    "rate": "16943.0",
+    "rise_and_fall": 4.0,
+    "name": "华东重机",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "血氧仪",
-      "智能穿戴"
+      "新型工业化",
+      "传感器"
      ]
     },
     "order": 41
    },
    {
-    "market": 33,
-    "code": "000818",
-    "rate": "25824.0",
-    "rise_and_fall": 6.0251,
-    "name": "航锦科技",
+    "market": 17,
+    "code": "600719",
+    "rate": "16783.0",
+    "rise_and_fall": 2.439,
+    "name": "大连热电",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "算力租赁",
-      "东数西算(算力)"
+      "国企改革",
+      "大连自贸区"
      ],
-     "popularity_tag": "6天3板"
+     "popularity_tag": "7天4板"
     },
     "order": 42
    },
    {
     "market": 17,
-    "code": "600868",
-    "rate": "24023.0",
-    "rise_and_fall": 10.1695,
-    "name": "梅雁吉祥",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "水泥概念",
-      "绿色电力"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 43
-   },
-   {
-    "market": 33,
-    "code": "000530",
-    "rate": "23905.0",
-    "rise_and_fall": 1.5686,
-    "name": "冰山冷热",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "无人零售",
-      "冰雪产业"
-     ]
-    },
-    "order": 44
-   },
-   {
-    "market": 17,
-    "code": "600103",
-    "rate": "23388.0",
-    "rise_and_fall": 2.4793,
-    "name": "青山纸业",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "乡村振兴",
-      "共封装光学(CPO)"
-     ]
-    },
-    "order": 45
-   },
-   {
-    "market": 17,
-    "code": "603667",
-    "rate": "23205.0",
-    "rise_and_fall": -3.3276,
-    "name": "五洲新春",
+    "code": "603119",
+    "rate": "16562.0",
+    "rise_and_fall": 10.0015,
+    "name": "浙江荣泰",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
       "减速器",
       "人形机器人"
-     ]
-    },
-    "order": 46
-   },
-   {
-    "market": 33,
-    "code": "002660",
-    "rate": "22866.0",
-    "rise_and_fall": 10.0137,
-    "name": "茂硕电源",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "粤港澳大湾区",
-      "智慧灯杆"
-     ],
-     "popularity_tag": "2天2板"
-    },
-    "order": 47
-   },
-   {
-    "market": 33,
-    "code": "002364",
-    "rate": "22364.0",
-    "rise_and_fall": 1.9301,
-    "name": "中恒电气",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "5G",
-      "数据中心(AIDC)"
-     ]
-    },
-    "order": 48
-   },
-   {
-    "market": 17,
-    "code": "603169",
-    "rate": "22362.0",
-    "rise_and_fall": 7.0033,
-    "name": "兰石重装",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "超超临界发电",
-      "光热发电"
-     ],
-     "popularity_tag": "2天1板"
-    },
-    "order": 49
-   },
-   {
-    "market": 33,
-    "code": "002696",
-    "rate": "21994.0",
-    "rise_and_fall": 9.9849,
-    "name": "百洋股份",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "预制菜",
-      "乡村振兴"
      ],
      "popularity_tag": "首板涨停"
     },
-    "order": 50
+    "order": 43
+   },
+   {
+    "market": 17,
+    "code": "600536",
+    "rate": "16344.0",
+    "rise_and_fall": 10.0,
+    "name": "中国软件",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "国产操作系统",
+      "华为鲲鹏"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 44
+   },
+   {
+    "market": 33,
+    "code": "002031",
+    "rate": "15861.0",
+    "rise_and_fall": 1.0772,
+    "name": "巨轮智能",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "减速器",
+      "人形机器人"
+     ],
+     "popularity_tag": "2天1板"
+    },
+    "order": 45
    },
    {
     "market": 17,
     "code": "600839",
-    "rate": "21728.0",
-    "rise_and_fall": -4.5994,
+    "rate": "15602.0",
+    "rise_and_fall": 3.4215,
     "name": "四川长虹",
     "hot_rank_chg": 0,
     "topic": null,
@@ -852,30 +776,97 @@
       "财税数字化"
      ]
     },
-    "order": 51
+    "order": 46
    },
    {
-    "market": 33,
-    "code": "002197",
-    "rate": "21139.0",
-    "rise_and_fall": -0.7778,
-    "name": "证通电子",
+    "market": 17,
+    "code": "605488",
+    "rate": "15078.0",
+    "rise_and_fall": 10.008,
+    "name": "福莱新材",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "数字水印",
-      "网络安全"
+      "人形机器人",
+      "苹果概念"
      ],
-     "popularity_tag": "2天1板"
+     "popularity_tag": "首板涨停"
     },
-    "order": 52
+    "order": 47
+   },
+   {
+    "market": 17,
+    "code": "600571",
+    "rate": "14974.0",
+    "rise_and_fall": 9.9704,
+    "name": "信雅达",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "跨境支付(CIPS)",
+      "移动支付"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 48
+   },
+   {
+    "market": 33,
+    "code": "300058",
+    "rate": "14777.0",
+    "rise_and_fall": 7.3254,
+    "name": "蓝色光标",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "快手概念",
+      "小红书概念"
+     ]
+    },
+    "order": 49
+   },
+   {
+    "market": 33,
+    "code": "300465",
+    "rate": "14705.0",
+    "rise_and_fall": 20.0407,
+    "name": "高伟达",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "数字货币",
+      "移动支付"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 50
+   },
+   {
+    "market": 17,
+    "code": "603578",
+    "rate": "14585.0",
+    "rise_and_fall": 10.0559,
+    "name": "三星新材",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "专精特新",
+      "共同富裕示范区"
+     ],
+     "popularity_tag": "3天3板"
+    },
+    "order": 51
    },
    {
     "market": 33,
     "code": "002384",
-    "rate": "21051.0",
-    "rise_and_fall": -4.1789,
+    "rate": "14551.0",
+    "rise_and_fall": -0.2678,
     "name": "东山精密",
     "hot_rank_chg": 0,
     "topic": null,
@@ -885,179 +876,45 @@
       "光纤概念"
      ]
     },
+    "order": 52
+   },
+   {
+    "market": 33,
+    "code": "002197",
+    "rate": "14470.0",
+    "rise_and_fall": 5.8231,
+    "name": "证通电子",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "数字水印",
+      "网络安全"
+     ]
+    },
     "order": 53
    },
    {
     "market": 17,
-    "code": "603069",
-    "rate": "20676.0",
-    "rise_and_fall": 9.9907,
-    "name": "海汽集团",
+    "code": "600418",
+    "rate": "14184.0",
+    "rise_and_fall": -0.7234,
+    "name": "江淮汽车",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "海南自贸区",
-      "旅游概念"
-     ],
-     "popularity_tag": "首板涨停"
+      "飞行汽车(eVTOL)",
+      "华为汽车"
+     ]
     },
     "order": 54
    },
    {
-    "market": 33,
-    "code": "002248",
-    "rate": "20327.0",
-    "rise_and_fall": 9.9682,
-    "name": "华东数控",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "工业母机",
-      "新型工业化"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 55
-   },
-   {
-    "market": 33,
-    "code": "002693",
-    "rate": "20254.0",
-    "rise_and_fall": 10.068,
-    "name": "双成药业",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "阿尔茨海默概念",
-      "辅助生殖"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 56
-   },
-   {
-    "market": 17,
-    "code": "603360",
-    "rate": "20130.0",
-    "rise_and_fall": 10.0461,
-    "name": "百傲化学",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "光刻机",
-      "芯片概念"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 57
-   },
-   {
-    "market": 17,
-    "code": "603232",
-    "rate": "19176.0",
-    "rise_and_fall": -3.8161,
-    "name": "格尔软件",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "电子身份证",
-      "数字货币"
-     ]
-    },
-    "order": 58
-   },
-   {
-    "market": 33,
-    "code": "002320",
-    "rate": "18846.0",
-    "rise_and_fall": 10.058,
-    "name": "海峡股份",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "海南自贸区",
-      "自由贸易港"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 59
-   },
-   {
-    "market": 33,
-    "code": "000566",
-    "rate": "18207.0",
-    "rise_and_fall": 9.8837,
-    "name": "海南海药",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "流感",
-      "仿制药一致性评价"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 60
-   },
-   {
-    "market": 17,
-    "code": "605179",
-    "rate": "18003.0",
-    "rise_and_fall": 8.3993,
-    "name": "一鸣食品",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "乳业",
-      "三胎概念"
-     ]
-    },
-    "order": 61
-   },
-   {
-    "market": 17,
-    "code": "600903",
-    "rate": "17472.0",
-    "rise_and_fall": 5.9603,
-    "name": "贵州燃气",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "天然气",
-      "页岩气"
-     ]
-    },
-    "order": 62
-   },
-   {
-    "market": 17,
-    "code": "603893",
-    "rate": "17455.0",
-    "rise_and_fall": -1.6569,
-    "name": "瑞芯微",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "智能音箱",
-      "AI眼镜"
-     ]
-    },
-    "order": 63
-   },
-   {
     "market": 17,
     "code": "603080",
-    "rate": "17175.0",
-    "rise_and_fall": 2.1378,
+    "rate": "14172.0",
+    "rise_and_fall": 10.0,
     "name": "新疆火炬",
     "hot_rank_chg": 0,
     "topic": null,
@@ -1065,32 +922,81 @@
      "concept_tag": [
       "天然气",
       "氢能源"
-     ]
+     ],
+     "popularity_tag": "首板涨停"
     },
-    "order": 64
+    "order": 55
    },
    {
-    "market": 17,
-    "code": "605188",
-    "rate": "17031.0",
-    "rise_and_fall": 10.0398,
-    "name": "国光连锁",
+    "market": 33,
+    "code": "002261",
+    "rate": "14033.0",
+    "rise_and_fall": 2.7312,
+    "name": "拓维信息",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "预制菜",
-      "冷链物流"
-     ],
-     "popularity_tag": "首板涨停"
+      "华为盘古",
+      "华为昇腾"
+     ]
     },
-    "order": 65
+    "order": 56
+   },
+   {
+    "market": 33,
+    "code": "300433",
+    "rate": "13985.0",
+    "rise_and_fall": 11.3685,
+    "name": "蓝思科技",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "同花顺果指数",
+      "AI手机"
+     ]
+    },
+    "order": 57
+   },
+   {
+    "market": 17,
+    "code": "600606",
+    "rate": "13924.0",
+    "rise_and_fall": -10.2041,
+    "name": "绿地控股",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "特色小镇",
+      "物业管理"
+     ]
+    },
+    "order": 58
+   },
+   {
+    "market": 17,
+    "code": "600396",
+    "rate": "13696.0",
+    "rise_and_fall": 1.0194,
+    "name": "华电辽能",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "碳中和",
+      "储能"
+     ],
+     "popularity_tag": "2天1板"
+    },
+    "order": 59
    },
    {
     "market": 17,
     "code": "603370",
-    "rate": "16918.0",
-    "rise_and_fall": -6.794,
+    "rate": "13652.0",
+    "rise_and_fall": 8.8993,
     "name": "华新精科",
     "hot_rank_chg": 0,
     "topic": null,
@@ -1098,50 +1004,146 @@
      "concept_tag": [
       "人形机器人",
       "工业母机"
-     ],
-     "popularity_tag": "8天4板"
+     ]
     },
-    "order": 66
+    "order": 60
    },
    {
     "market": 33,
-    "code": "002682",
-    "rate": "16551.0",
-    "rise_and_fall": 10.0796,
-    "name": "龙洲股份",
+    "code": "000818",
+    "rate": "13209.0",
+    "rise_and_fall": -1.8942,
+    "name": "航锦科技",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "海峡两岸",
-      "水利"
+      "算力租赁",
+      "东数西算(算力)"
+     ]
+    },
+    "order": 61
+   },
+   {
+    "market": 17,
+    "code": "603712",
+    "rate": "13143.0",
+    "rise_and_fall": 9.9825,
+    "name": "七一二",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "军民融合",
+      "军工信息化"
      ],
      "popularity_tag": "首板涨停"
+    },
+    "order": 62
+   },
+   {
+    "market": 33,
+    "code": "000530",
+    "rate": "13022.0",
+    "rise_and_fall": 2.2201,
+    "name": "冰山冷热",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "无人零售",
+      "冰雪产业"
+     ]
+    },
+    "order": 63
+   },
+   {
+    "market": 17,
+    "code": "688023",
+    "rate": "12780.0",
+    "rise_and_fall": 20.0086,
+    "name": "安恒信息",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "华为昇腾",
+      "数据安全"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 64
+   },
+   {
+    "market": 17,
+    "code": "603667",
+    "rate": "12748.0",
+    "rise_and_fall": 3.5065,
+    "name": "五洲新春",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "减速器",
+      "人形机器人"
+     ]
+    },
+    "order": 65
+   },
+   {
+    "market": 33,
+    "code": "000572",
+    "rate": "12666.0",
+    "rise_and_fall": 1.4286,
+    "name": "海马汽车",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "网约车",
+      "乡村振兴"
+     ],
+     "popularity_tag": "6天3板"
+    },
+    "order": 66
+   },
+   {
+    "market": 17,
+    "code": "600103",
+    "rate": "12615.0",
+    "rise_and_fall": -2.1505,
+    "name": "青山纸业",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "乡村振兴",
+      "共封装光学(CPO)"
+     ]
     },
     "order": 67
    },
    {
     "market": 17,
-    "code": "601777",
-    "rate": "16266.0",
-    "rise_and_fall": -2.9491,
-    "name": "千里科技",
+    "code": "600171",
+    "rate": "12507.0",
+    "rise_and_fall": -0.5198,
+    "name": "上海贝岭",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "两轮车",
-      "无人驾驶"
-     ],
-     "popularity_tag": "3天2板"
+      "MCU芯片",
+      "汽车芯片"
+     ]
     },
     "order": 68
    },
    {
     "market": 33,
     "code": "300308",
-    "rate": "16166.0",
-    "rise_and_fall": -1.3079,
+    "rate": "12151.0",
+    "rise_and_fall": -1.4204,
     "name": "中际旭创",
     "hot_rank_chg": 0,
     "topic": null,
@@ -1155,485 +1157,59 @@
    },
    {
     "market": 33,
-    "code": "000592",
-    "rate": "16011.0",
-    "rise_and_fall": 0.6042,
-    "name": "平潭发展",
+    "code": "002565",
+    "rate": "12131.0",
+    "rise_and_fall": 4.0816,
+    "name": "顺灏股份",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "福建自贸区",
-      "海峡两岸"
-     ]
+      "卫星导航",
+      "商业航天"
+     ],
+     "popularity_tag": "2天1板"
     },
     "order": 70
    },
    {
-    "market": 17,
-    "code": "603009",
-    "rate": "15920.0",
-    "rise_and_fall": -10.005,
-    "name": "北特科技",
+    "market": 33,
+    "code": "002230",
+    "rate": "12061.0",
+    "rise_and_fall": 7.3072,
+    "name": "科大讯飞",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "人形机器人",
-      "汽车热管理"
-     ],
-     "popularity_tag": "2天1板"
+      "互联网保险",
+      "AI智能体"
+     ]
     },
     "order": 71
    },
    {
     "market": 33,
-    "code": "002579",
-    "rate": "15690.0",
-    "rise_and_fall": -2.1206,
-    "name": "中京电子",
+    "code": "002617",
+    "rate": "12060.0",
+    "rise_and_fall": 4.7368,
+    "name": "露笑科技",
     "hot_rank_chg": 0,
     "topic": null,
     "tag": {
      "concept_tag": [
-      "共封装光学(CPO)",
-      "PCB概念"
-     ]
+      "电力物联网",
+      "第三代半导体"
+     ],
+     "popularity_tag": "2天1板"
     },
     "order": 72
    },
    {
-    "market": 33,
-    "code": "002261",
-    "rate": "15601.0",
-    "rise_and_fall": -1.7631,
-    "name": "拓维信息",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "华为盘古",
-      "华为昇腾"
-     ]
-    },
-    "order": 73
-   },
-   {
-    "market": 17,
-    "code": "603578",
-    "rate": "15350.0",
-    "rise_and_fall": 9.9509,
-    "name": "三星新材",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "专精特新",
-      "共同富裕示范区"
-     ],
-     "popularity_tag": "2天2板"
-    },
-    "order": 74
-   },
-   {
-    "market": 33,
-    "code": "000521",
-    "rate": "15318.0",
-    "rise_and_fall": 2.1956,
-    "name": "长虹美菱",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "高股息精选",
-      "血氧仪"
-     ]
-    },
-    "order": 75
-   },
-   {
-    "market": 33,
-    "code": "000993",
-    "rate": "15310.0",
-    "rise_and_fall": 3.7903,
-    "name": "闽东电力",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "绿色电力",
-      "风电"
-     ]
-    },
-    "order": 76
-   },
-   {
-    "market": 17,
-    "code": "603728",
-    "rate": "15299.0",
-    "rise_and_fall": -5.8045,
-    "name": "鸣志电器",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "减速器",
-      "人形机器人"
-     ],
-     "popularity_tag": "3天2板"
-    },
-    "order": 77
-   },
-   {
-    "market": 17,
-    "code": "600641",
-    "rate": "14881.0",
-    "rise_and_fall": 0.8469,
-    "name": "先导基电",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "存储芯片",
-      "第三代半导体"
-     ]
-    },
-    "order": 78
-   },
-   {
-    "market": 33,
-    "code": "002172",
-    "rate": "14529.0",
-    "rise_and_fall": 6.1947,
-    "name": "澳洋健康",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "高压氧舱",
-      "毛发医疗"
-     ]
-    },
-    "order": 79
-   },
-   {
-    "market": 33,
-    "code": "002506",
-    "rate": "14348.0",
-    "rise_and_fall": -9.816,
-    "name": "协鑫集成",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "BC电池",
-      "TOPCON电池"
-     ]
-    },
-    "order": 80
-   },
-   {
-    "market": 17,
-    "code": "603357",
-    "rate": "14304.0",
-    "rise_and_fall": 5.4366,
-    "name": "设计总院",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "量子科技",
-      "地下管网"
-     ]
-    },
-    "order": 81
-   },
-   {
-    "market": 17,
-    "code": "603109",
-    "rate": "13982.0",
-    "rise_and_fall": 10.0061,
-    "name": "神驰机电",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "农机",
-      "机器人概念"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 82
-   },
-   {
-    "market": 33,
-    "code": "002255",
-    "rate": "13921.0",
-    "rise_and_fall": 9.9379,
-    "name": "海陆重工",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "核电",
-      "固废处理"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 83
-   },
-   {
-    "market": 33,
-    "code": "001208",
-    "rate": "13840.0",
-    "rise_and_fall": 4.8544,
-    "name": "华菱线缆",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "海工装备",
-      "可控核聚变"
-     ],
-     "popularity_tag": "2天1板"
-    },
-    "order": 84
-   },
-   {
-    "market": 17,
-    "code": "600519",
-    "rate": "13666.0",
-    "rise_and_fall": 2.021,
-    "name": "贵州茅台",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "超级品牌",
-      "同花顺漂亮100"
-     ]
-    },
-    "order": 85
-   },
-   {
-    "market": 33,
-    "code": "000525",
-    "rate": "13558.0",
-    "rise_and_fall": 0.2,
-    "name": "红太阳",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "草甘膦",
-      "NMN概念"
-     ]
-    },
-    "order": 86
-   },
-   {
-    "market": 17,
-    "code": "600785",
-    "rate": "13504.0",
-    "rise_and_fall": 5.6569,
-    "name": "新华百货",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "粮食概念",
-      "IP经济(谷子经济)"
-     ],
-     "popularity_tag": "2天1板"
-    },
-    "order": 87
-   },
-   {
-    "market": 33,
-    "code": "002164",
-    "rate": "13379.0",
-    "rise_and_fall": -8.8459,
-    "name": "宁波东力",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "减速器",
-      "人形机器人"
-     ]
-    },
-    "order": 88
-   },
-   {
-    "market": 17,
-    "code": "603668",
-    "rate": "13310.0",
-    "rise_and_fall": 9.9352,
-    "name": "天马科技",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "C2M概念",
-      "海峡两岸"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 89
-   },
-   {
-    "market": 33,
-    "code": "300086",
-    "rate": "13188.0",
-    "rise_and_fall": 20.0873,
-    "name": "康芝药业",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "海南自贸区",
-      "仿制药一致性评价"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 90
-   },
-   {
-    "market": 17,
-    "code": "600126",
-    "rate": "12968.0",
-    "rise_and_fall": 3.056,
-    "name": "杭钢股份",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "算力租赁",
-      "国资云"
-     ]
-    },
-    "order": 91
-   },
-   {
-    "market": 17,
-    "code": "603163",
-    "rate": "12949.0",
-    "rise_and_fall": 10.0,
-    "name": "圣晖集成",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "中芯国际概念",
-      "芯片概念"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 92
-   },
-   {
-    "market": 33,
-    "code": "001212",
-    "rate": "12469.0",
-    "rise_and_fall": 7.0205,
-    "name": "中旗新材",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "先进封装",
-      "玻璃基板"
-     ]
-    },
-    "order": 93
-   },
-   {
-    "market": 17,
-    "code": "600850",
-    "rate": "12359.0",
-    "rise_and_fall": -1.297,
-    "name": "电科数字",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "华为鲲鹏",
-      "数据安全"
-     ],
-     "popularity_tag": "2天1板"
-    },
-    "order": 94
-   },
-   {
-    "market": 17,
-    "code": "600726",
-    "rate": "12114.0",
-    "rise_and_fall": 9.1811,
-    "name": "华电能源",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "超超临界发电",
-      "绿色电力"
-     ]
-    },
-    "order": 95
-   },
-   {
-    "market": 33,
-    "code": "300078",
-    "rate": "12108.0",
-    "rise_and_fall": 20.1754,
-    "name": "思创智联",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "数据要素",
-      "区块链"
-     ],
-     "popularity_tag": "首板涨停"
-    },
-    "order": 96
-   },
-   {
-    "market": 17,
-    "code": "600467",
-    "rate": "12063.0",
-    "rise_and_fall": 2.2222,
-    "name": "好当家",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "中韩自贸区",
-      "预制菜"
-     ]
-    },
-    "order": 97
-   },
-   {
-    "market": 17,
-    "code": "605011",
-    "rate": "11891.0",
-    "rise_and_fall": 7.0487,
-    "name": "杭州热电",
-    "hot_rank_chg": 0,
-    "topic": null,
-    "tag": {
-     "concept_tag": [
-      "绿色电力",
-      "国企改革"
-     ]
-    },
-    "order": 98
-   },
-   {
     "market": 17,
     "code": "688825",
-    "rate": "11876.0",
-    "rise_and_fall": 2.1224,
+    "rate": "11926.0",
+    "rise_and_fall": -2.1266,
     "name": "长鑫科技",
     "hot_rank_chg": 0,
     "topic": null,
@@ -1643,13 +1219,327 @@
       "存储芯片"
      ]
     },
-    "order": 99
+    "order": 73
+   },
+   {
+    "market": 33,
+    "code": "000678",
+    "rate": "11781.0",
+    "rise_and_fall": 0.6424,
+    "name": "襄阳轴承",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "减速器",
+      "农机"
+     ]
+    },
+    "order": 74
+   },
+   {
+    "market": 17,
+    "code": "605577",
+    "rate": "11430.0",
+    "rise_and_fall": 9.9937,
+    "name": "龙版传媒",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "AI视频",
+      "文化传媒概念"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 75
+   },
+   {
+    "market": 33,
+    "code": "002317",
+    "rate": "11325.0",
+    "rise_and_fall": 9.9802,
+    "name": "众生药业",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "创新药",
+      "幽门螺杆菌概念"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 76
+   },
+   {
+    "market": 33,
+    "code": "002076",
+    "rate": "11213.0",
+    "rise_and_fall": 9.8039,
+    "name": "星光股份",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "量子科技",
+      "网络安全"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 77
+   },
+   {
+    "market": 33,
+    "code": "300369",
+    "rate": "11023.0",
+    "rise_and_fall": 12.5264,
+    "name": "绿盟科技",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "MLOps概念",
+      "华为欧拉"
+     ]
+    },
+    "order": 78
+   },
+   {
+    "market": 33,
+    "code": "002482",
+    "rate": "10763.0",
+    "rise_and_fall": 10.2273,
+    "name": "广田集团",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "深圳国企改革",
+      "装配式建筑"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 79
+   },
+   {
+    "market": 17,
+    "code": "600850",
+    "rate": "10645.0",
+    "rise_and_fall": 7.753,
+    "name": "电科数字",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "华为鲲鹏",
+      "数据安全"
+     ]
+    },
+    "order": 80
+   },
+   {
+    "market": 17,
+    "code": "688836",
+    "rate": "10627.0",
+    "rise_and_fall": 0.4483,
+    "name": "宇树科技",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "人形机器人",
+      "科创次新股"
+     ]
+    },
+    "order": 81
+   },
+   {
+    "market": 17,
+    "code": "600198",
+    "rate": "10576.0",
+    "rise_and_fall": 7.7139,
+    "name": "大唐电信",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "量子科技",
+      "移动支付"
+     ]
+    },
+    "order": 82
+   },
+   {
+    "market": 33,
+    "code": "002987",
+    "rate": "10522.0",
+    "rise_and_fall": 10.0184,
+    "name": "京北方",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "跨境支付(CIPS)",
+      "数字货币"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 83
+   },
+   {
+    "market": 33,
+    "code": "300502",
+    "rate": "10426.0",
+    "rise_and_fall": -1.0076,
+    "name": "新易盛",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "共封装光学(CPO)",
+      "5G"
+     ]
+    },
+    "order": 84
+   },
+   {
+    "market": 33,
+    "code": "002139",
+    "rate": "10289.0",
+    "rise_and_fall": 9.9723,
+    "name": "拓邦股份",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "两轮车",
+      "新型工业化"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 85
+   },
+   {
+    "market": 17,
+    "code": "600900",
+    "rate": "10125.0",
+    "rise_and_fall": -1.2155,
+    "name": "长江电力",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "同花顺中特估100",
+      "高股息精选"
+     ]
+    },
+    "order": 86
+   },
+   {
+    "market": 17,
+    "code": "603316",
+    "rate": "10066.0",
+    "rise_and_fall": 0.5552,
+    "name": "诚邦股份",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "存储芯片",
+      "芯片概念"
+     ],
+     "popularity_tag": "10天5板"
+    },
+    "order": 87
+   },
+   {
+    "market": 17,
+    "code": "600519",
+    "rate": "10016.0",
+    "rise_and_fall": -1.0228,
+    "name": "贵州茅台",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "超级品牌",
+      "同花顺漂亮100"
+     ]
+    },
+    "order": 88
+   },
+   {
+    "market": 33,
+    "code": "300921",
+    "rate": "9974.0",
+    "rise_and_fall": 20.0299,
+    "name": "南凌科技",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "信创",
+      "云计算"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 89
+   },
+   {
+    "market": 17,
+    "code": "688137",
+    "rate": "9806.0",
+    "rise_and_fall": 20.0,
+    "name": "近岸蛋白",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "CRO概念",
+      "细胞免疫治疗"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 90
+   },
+   {
+    "market": 33,
+    "code": "002354",
+    "rate": "9693.0",
+    "rise_and_fall": 4.5322,
+    "name": "天娱数科",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "快手概念",
+      "AI视频"
+     ]
+    },
+    "order": 91
+   },
+   {
+    "market": 33,
+    "code": "002912",
+    "rate": "9435.0",
+    "rise_and_fall": 10.023,
+    "name": "中新赛克",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "财税数字化",
+      "数据安全"
+     ],
+     "popularity_tag": "首板涨停"
+    },
+    "order": 92
    },
    {
     "market": 33,
     "code": "003021",
-    "rate": "11864.0",
-    "rise_and_fall": -6.5688,
+    "rate": "9354.0",
+    "rise_and_fall": 8.0126,
     "name": "兆威机电",
     "hot_rank_chg": 0,
     "topic": null,
@@ -1657,15 +1547,128 @@
      "concept_tag": [
       "减速器",
       "人形机器人"
+     ]
+    },
+    "order": 93
+   },
+   {
+    "market": 33,
+    "code": "002579",
+    "rate": "9336.0",
+    "rise_and_fall": 2.7759,
+    "name": "中京电子",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "共封装光学(CPO)",
+      "PCB概念"
+     ]
+    },
+    "order": 94
+   },
+   {
+    "market": 17,
+    "code": "603169",
+    "rate": "9238.0",
+    "rise_and_fall": -1.3699,
+    "name": "兰石重装",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "超超临界发电",
+      "光热发电"
+     ]
+    },
+    "order": 95
+   },
+   {
+    "market": 33,
+    "code": "001317",
+    "rate": "9233.0",
+    "rise_and_fall": 3.0694,
+    "name": "三羊马",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "拼多多概念",
+      "跨境电商"
      ],
-     "popularity_tag": "4天2板"
+     "popularity_tag": "3天2板"
+    },
+    "order": 96
+   },
+   {
+    "market": 17,
+    "code": "603926",
+    "rate": "9177.0",
+    "rise_and_fall": 9.9879,
+    "name": "铁流股份",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "农机",
+      "长安汽车概念"
+     ],
+     "popularity_tag": "5天3板"
+    },
+    "order": 97
+   },
+   {
+    "market": 33,
+    "code": "002050",
+    "rate": "9152.0",
+    "rise_and_fall": 3.7178,
+    "name": "三花智控",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "人形机器人",
+      "汽车热管理"
+     ]
+    },
+    "order": 98
+   },
+   {
+    "market": 17,
+    "code": "600712",
+    "rate": "9003.0",
+    "rise_and_fall": 5.4902,
+    "name": "南宁百货",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "免税店",
+      "农村电商"
+     ]
+    },
+    "order": 99
+   },
+   {
+    "market": 17,
+    "code": "603893",
+    "rate": "8947.0",
+    "rise_and_fall": 2.7825,
+    "name": "瑞芯微",
+    "hot_rank_chg": 0,
+    "topic": null,
+    "tag": {
+     "concept_tag": [
+      "智能音箱",
+      "AI眼镜"
+     ]
     },
     "order": 100
    }
   ]
  },
  "status_msg": "success",
- "fetched_at": "2026-12-21T02:11:23+08:00",
- "fetched_epoch": 1797790283,
+ "fetched_at": "2026-12-22T05:57:39+08:00",
+ "fetched_epoch": 1797890259,
  "source": "https://dq.10jqka.com.cn/fuyao/hot_list_data/out/hot_list/v1/stock?stock_type=a&type=hour&list_type=normal"
 }
